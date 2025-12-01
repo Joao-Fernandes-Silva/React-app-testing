@@ -3,6 +3,7 @@ import Car from './vehicle.jsx';
 import Client from './client.jsx';
 import Parent from './childten.jsx';
 import Shoot from './weapon.jsx';
+import Control from './game.jsx';
 
 function Garage() {
   const cars = [
@@ -79,5 +80,6 @@ createRoot(document.getElementById('root')).render(
     <DestructuringRest brand="Ford" model="Mustang" color="red" year={1969} />
     <Parent /> */}
     <Shoot />
+    <Control control={true}/>
   </>
 )
